@@ -31,6 +31,7 @@
 - [[Device-ControlBunker]]
 - [[Device-Cylinder]]
 - [[Device-DataReader]]
+- [[Device-DrivePosition]]
 - [[Device-DriveSimple]]
 - [[Device-LinkByte]]
 - [[Device-Lock]]
